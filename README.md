@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Arulvizhi015/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Arulvizhi015/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Arulvizhi015/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0566-reshape-the-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0867-transpose-matrix) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Arulvizhi015/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Arulvizhi015/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Arulvizhi015/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Arulvizhi015/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Two Pointers
 |  |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Arulvizhi015/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Arulvizhi015/leetcode/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Arulvizhi015/leetcode/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/Arulvizhi015/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/Arulvizhi015/leetcode/tree/master/0443-string-compression) |
 | [3983-subsequence-after-one-replacement](https://github.com/Arulvizhi015/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
@@ -141,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Arulvizhi015/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Arulvizhi015/leetcode/tree/master/0367-valid-perfect-square) |
 ## Prime Factorization
 |  |
@@ -153,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Arulvizhi015/leetcode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Arulvizhi015/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Arulvizhi015/leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Quicksort
 |  |
 | ------- |
