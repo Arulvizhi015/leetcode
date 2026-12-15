@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Arulvizhi015/leetcode/tree/master/0415-add-strings) |
 | [0443-string-compression](https://github.com/Arulvizhi015/leetcode/tree/master/0443-string-compression) |
 | [0709-to-lower-case](https://github.com/Arulvizhi015/leetcode/tree/master/0709-to-lower-case) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Arulvizhi015/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/Arulvizhi015/leetcode/tree/master/1108-defanging-an-ip-address) |
 | [3983-subsequence-after-one-replacement](https://github.com/Arulvizhi015/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
@@ -199,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Arulvizhi015/leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Stack
+|  |
+| ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Arulvizhi015/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 <!---LeetCode Topics End-->
