@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Arulvizhi015/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0933-number-of-recent-calls](https://github.com/Arulvizhi015/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Design
 |  |
 | ------- |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/Arulvizhi015/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Arulvizhi015/leetcode/tree/master/0706-design-hashmap) |
+| [0933-number-of-recent-calls](https://github.com/Arulvizhi015/leetcode/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/Arulvizhi015/leetcode/tree/master/1472-design-browser-history) |
 | [1603-design-parking-system](https://github.com/Arulvizhi015/leetcode/tree/master/1603-design-parking-system) |
 ## Linked List
@@ -288,5 +290,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/Arulvizhi015/leetcode/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/Arulvizhi015/leetcode/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
