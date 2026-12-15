@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Arulvizhi015/leetcode/tree/master/0509-fibonacci-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Arulvizhi015/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [2119-a-number-after-a-double-reversal](https://github.com/Arulvizhi015/leetcode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/Arulvizhi015/leetcode/tree/master/2235-add-two-integers) |
 ## Bit Manipulation
 |  |
