@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Arulvizhi015/leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Arulvizhi015/leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Arulvizhi015/leetcode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Arulvizhi015/leetcode/tree/master/0067-add-binary) |
 | [0202-happy-number](https://github.com/Arulvizhi015/leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Arulvizhi015/leetcode/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Arulvizhi015/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Arulvizhi015/leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/Arulvizhi015/leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Arulvizhi015/leetcode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/Arulvizhi015/leetcode/tree/master/0415-add-strings) |
 | [0566-reshape-the-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0566-reshape-the-matrix) |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/Arulvizhi015/leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/Arulvizhi015/leetcode/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/Arulvizhi015/leetcode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/Arulvizhi015/leetcode/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/Arulvizhi015/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Arulvizhi015/leetcode/tree/master/0344-reverse-string) |
 | [0415-add-strings](https://github.com/Arulvizhi015/leetcode/tree/master/0415-add-strings) |
