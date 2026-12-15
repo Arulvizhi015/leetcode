@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Arulvizhi015/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Arulvizhi015/leetcode/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Arulvizhi015/leetcode/tree/master/0344-reverse-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Arulvizhi015/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -156,4 +157,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Arulvizhi015/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Arulvizhi015/leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/Arulvizhi015/leetcode/tree/master/0709-to-lower-case) |
+| [3983-subsequence-after-one-replacement](https://github.com/Arulvizhi015/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
