@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Arulvizhi015/leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Arulvizhi015/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -11,10 +12,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
 ## Brainteaser
 |  |
