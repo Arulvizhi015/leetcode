@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Arulvizhi015/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Arulvizhi015/leetcode/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Arulvizhi015/leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Arulvizhi015/leetcode/tree/master/0367-valid-perfect-square) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Arulvizhi015/leetcode/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Arulvizhi015/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Recursion
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Arulvizhi015/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Arulvizhi015/leetcode/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
 | [0566-reshape-the-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Arulvizhi015/leetcode/tree/master/1572-matrix-diagonal-sum) |
@@ -107,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Arulvizhi015/leetcode/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -132,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Arulvizhi015/leetcode/tree/master/0367-valid-perfect-square) |
 ## Prime Factorization
 |  |
@@ -142,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Arulvizhi015/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Arulvizhi015/leetcode/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
 | ------- |
