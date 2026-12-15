@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Arulvizhi015/leetcode/tree/master/0706-design-hashmap) |
 | [0867-transpose-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0867-transpose-matrix) |
+| [1472-design-browser-history](https://github.com/Arulvizhi015/leetcode/tree/master/1472-design-browser-history) |
 | [1572-matrix-diagonal-sum](https://github.com/Arulvizhi015/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Arulvizhi015/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Arulvizhi015/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Arulvizhi015/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1472-design-browser-history](https://github.com/Arulvizhi015/leetcode/tree/master/1472-design-browser-history) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -261,12 +263,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/Arulvizhi015/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Arulvizhi015/leetcode/tree/master/0706-design-hashmap) |
+| [1472-design-browser-history](https://github.com/Arulvizhi015/leetcode/tree/master/1472-design-browser-history) |
 | [1603-design-parking-system](https://github.com/Arulvizhi015/leetcode/tree/master/1603-design-parking-system) |
 ## Linked List
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Arulvizhi015/leetcode/tree/master/0706-design-hashmap) |
+| [1472-design-browser-history](https://github.com/Arulvizhi015/leetcode/tree/master/1472-design-browser-history) |
 ## Hash Function
 |  |
 | ------- |
@@ -277,4 +281,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Arulvizhi015/leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Arulvizhi015/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Arulvizhi015/leetcode/tree/master/1472-design-browser-history) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Arulvizhi015/leetcode/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
