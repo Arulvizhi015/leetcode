@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Arulvizhi015/leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
+| [0509-fibonacci-number](https://github.com/Arulvizhi015/leetcode/tree/master/0509-fibonacci-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Arulvizhi015/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/Arulvizhi015/leetcode/tree/master/2235-add-two-integers) |
 ## Bit Manipulation
@@ -20,8 +21,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
+| [0509-fibonacci-number](https://github.com/Arulvizhi015/leetcode/tree/master/0509-fibonacci-number) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Arulvizhi015/leetcode/tree/master/0319-bulb-switcher) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Arulvizhi015/leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Arulvizhi015/leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
