@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Arulvizhi015/leetcode/tree/master/0009-palindrome-number) |
+| [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Arulvizhi015/leetcode/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Arulvizhi015/leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
@@ -34,4 +35,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Arulvizhi015/leetcode/tree/master/0509-fibonacci-number) |
+## Array
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
