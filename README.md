@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Arulvizhi015/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Arulvizhi015/leetcode/tree/master/0706-design-hashmap) |
+| [1396-design-underground-system](https://github.com/Arulvizhi015/leetcode/tree/master/1396-design-underground-system) |
 ## Two Pointers
 |  |
 | ------- |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/Arulvizhi015/leetcode/tree/master/0709-to-lower-case) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Arulvizhi015/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/Arulvizhi015/leetcode/tree/master/1108-defanging-an-ip-address) |
+| [1396-design-underground-system](https://github.com/Arulvizhi015/leetcode/tree/master/1396-design-underground-system) |
 | [3983-subsequence-after-one-replacement](https://github.com/Arulvizhi015/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Arulvizhi015/leetcode/tree/master/0706-design-hashmap) |
 | [0933-number-of-recent-calls](https://github.com/Arulvizhi015/leetcode/tree/master/0933-number-of-recent-calls) |
+| [1396-design-underground-system](https://github.com/Arulvizhi015/leetcode/tree/master/1396-design-underground-system) |
 | [1472-design-browser-history](https://github.com/Arulvizhi015/leetcode/tree/master/1472-design-browser-history) |
 | [1603-design-parking-system](https://github.com/Arulvizhi015/leetcode/tree/master/1603-design-parking-system) |
 ## Linked List
