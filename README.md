@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Arulvizhi015/leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Arulvizhi015/leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Arulvizhi015/leetcode/tree/master/0367-valid-perfect-square) |
+| [0415-add-strings](https://github.com/Arulvizhi015/leetcode/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Arulvizhi015/leetcode/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Arulvizhi015/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Arulvizhi015/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Arulvizhi015/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/Arulvizhi015/leetcode/tree/master/0258-add-digits) |
+| [0415-add-strings](https://github.com/Arulvizhi015/leetcode/tree/master/0415-add-strings) |
 | [0566-reshape-the-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0867-transpose-matrix) |
 ## Hash Table
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Arulvizhi015/leetcode/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/Arulvizhi015/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Arulvizhi015/leetcode/tree/master/0344-reverse-string) |
+| [0415-add-strings](https://github.com/Arulvizhi015/leetcode/tree/master/0415-add-strings) |
 | [0443-string-compression](https://github.com/Arulvizhi015/leetcode/tree/master/0443-string-compression) |
 | [0709-to-lower-case](https://github.com/Arulvizhi015/leetcode/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/Arulvizhi015/leetcode/tree/master/1108-defanging-an-ip-address) |
