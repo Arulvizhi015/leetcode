@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Arulvizhi015/leetcode/tree/master/0014-longest-common-prefix) |
 | [0048-rotate-image](https://github.com/Arulvizhi015/leetcode/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/Arulvizhi015/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/Arulvizhi015/leetcode/tree/master/0075-sort-colors) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Arulvizhi015/leetcode/tree/master/0008-string-to-integer-atoi) |
+| [0014-longest-common-prefix](https://github.com/Arulvizhi015/leetcode/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/Arulvizhi015/leetcode/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/Arulvizhi015/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Arulvizhi015/leetcode/tree/master/0344-reverse-string) |
@@ -162,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/Arulvizhi015/leetcode/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/Arulvizhi015/leetcode/tree/master/1108-defanging-an-ip-address) |
 | [3983-subsequence-after-one-replacement](https://github.com/Arulvizhi015/leetcode/tree/master/3983-subsequence-after-one-replacement) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Arulvizhi015/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
