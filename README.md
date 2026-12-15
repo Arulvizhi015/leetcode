@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Arulvizhi015/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Arulvizhi015/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/Arulvizhi015/leetcode/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Arulvizhi015/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0566-reshape-the-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0867-transpose-matrix) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Arulvizhi015/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Arulvizhi015/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/Arulvizhi015/leetcode/tree/master/0414-third-maximum-number) |
 ## Quicksort
 |  |
 | ------- |
