@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Arulvizhi015/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Arulvizhi015/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Arulvizhi015/leetcode/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/Arulvizhi015/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Arulvizhi015/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Arulvizhi015/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/Arulvizhi015/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Arulvizhi015/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Arulvizhi015/leetcode/tree/master/0268-missing-number) |
@@ -193,4 +195,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Arulvizhi015/leetcode/tree/master/0014-longest-common-prefix) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Arulvizhi015/leetcode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
