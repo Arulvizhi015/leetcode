@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Arulvizhi015/leetcode/tree/master/0509-fibonacci-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Arulvizhi015/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Arulvizhi015/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1952-three-divisors](https://github.com/Arulvizhi015/leetcode/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Arulvizhi015/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Arulvizhi015/leetcode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/Arulvizhi015/leetcode/tree/master/2235-add-two-integers) |
@@ -55,11 +56,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/Arulvizhi015/leetcode/tree/master/1952-three-divisors) |
 ## Number Theory
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Arulvizhi015/leetcode/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/Arulvizhi015/leetcode/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Arulvizhi015/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/Arulvizhi015/leetcode/tree/master/2413-smallest-even-multiple) |
 ## Primality Test
@@ -70,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/Arulvizhi015/leetcode/tree/master/1952-three-divisors) |
 ## Prime Number Sieve
 |  |
 | ------- |
@@ -102,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0367-valid-perfect-square](https://github.com/Arulvizhi015/leetcode/tree/master/0367-valid-perfect-square) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/Arulvizhi015/leetcode/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
