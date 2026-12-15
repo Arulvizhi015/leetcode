@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Arulvizhi015/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Arulvizhi015/leetcode/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/Arulvizhi015/leetcode/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Arulvizhi015/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Arulvizhi015/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Arulvizhi015/leetcode/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/Arulvizhi015/leetcode/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
@@ -116,5 +118,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Arulvizhi015/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Arulvizhi015/leetcode/tree/master/0088-merge-sorted-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Arulvizhi015/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Arulvizhi015/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
