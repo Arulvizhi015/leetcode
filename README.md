@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Arulvizhi015/leetcode/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Arulvizhi015/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0566-reshape-the-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0566-reshape-the-matrix) |
+| [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 | [0867-transpose-matrix](https://github.com/Arulvizhi015/leetcode/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Arulvizhi015/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Arulvizhi015/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Arulvizhi015/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Arulvizhi015/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Arulvizhi015/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 ## Two Pointers
 |  |
 | ------- |
@@ -250,5 +252,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 | [1603-design-parking-system](https://github.com/Arulvizhi015/leetcode/tree/master/1603-design-parking-system) |
+## Linked List
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Arulvizhi015/leetcode/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
